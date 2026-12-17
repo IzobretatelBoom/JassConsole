@@ -1,0 +1,24 @@
+// DemoSpawnAtCamera.jass
+// Single-player demo (line script): spawns a unit at the camera target for the
+// local player and selects it.
+//
+// Run from the external console or F7 overlay:
+//     run DemoSpawnAtCamera 'hfoo'    // Footman
+//     run DemoSpawnAtCamera 'hrif'    // Rifleman
+//     run DemoSpawnAtCamera 'Hpal'    // Paladin
+//
+// $1 is a fourcc literal in single quotes and is passed as an integer unit id.
+//
+// WARNING: single-player only. CreateUnit() changes game state only locally;
+// in multiplayer it would desync the game.
+//
+// Variables ($x, $y, $p, $u) are console variables; they stay available after
+// the script finishes (use `vars` to inspect, `reset` to clear).
+
+$raw = $1
+$x = GetCameraTargetPositionX()
+$y = GetCameraTargetPositionY()
+$p = lp()
+$u = CreateUnit($p, $raw, $x, $y, 270)
+SelectUnit($u, true)
+PingMinimap($x, $y, 4.0)

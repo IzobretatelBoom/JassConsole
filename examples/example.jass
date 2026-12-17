@@ -1,0 +1,6 @@
+// example.jass
+// Minimal read-only line script. Run:
+//     run example
+bj_PI
+Player(0)
+GetPlayerState(Player(0), PLAYER_STATE_RESOURCE_GOLD)

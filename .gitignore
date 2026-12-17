@@ -1,0 +1,22 @@
+# MSVC build intermediates
+obj/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.tlog
+*.lastbuildstate
+
+# Local editor/OS files
+.vs/
+Thumbs.db
+desktop.ini
+
+# Runtime files (when the project folder is inside the game directory)
+stock.toc
+__script_run_*.j
+JassConsole.log
+JassConsole.cmd
+JassConsole.cmd.work

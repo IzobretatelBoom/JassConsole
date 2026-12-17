@@ -1,0 +1,21 @@
+// DemoConsoleTour.jass
+// Read-only tour of console features. Safe to run in single-player and
+// multiplayer: it only reads values and local camera state, changes nothing.
+//
+// Run:
+//     run DemoConsoleTour
+//     >> run DemoConsoleTour        (from the in-game F7 overlay)
+
+bj_PI
+bj_DEGTORAD
+Player(0)
+GetPlayerName(lp())
+GetPlayerState(Player(0), PLAYER_STATE_RESOURCE_GOLD)
+lp()
+
+$cx = GetCameraTargetPositionX()
+$cy = GetCameraTargetPositionY()
+$cz = GetCameraTargetPositionZ()
+$cx
+$cy
+$cz

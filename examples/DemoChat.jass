@@ -1,0 +1,9 @@
+// DemoChat.jass
+// Network demo (line script): sends one real game chat message. Other players
+// see it as normal chat from your player name; map chat triggers also fire.
+//
+// Run:
+//     run DemoChat
+//     >> run DemoChat        (from the in-game F7 overlay)
+
+say JassConsole demo: hello from the console!

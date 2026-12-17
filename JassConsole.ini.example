@@ -1,0 +1,29 @@
+[settings]
+; Key that shows/hides the external console (F1..F24, HOME, END, INSERT, PAUSE, TAB, SCROLL, ` or a character)
+Hotkey=F8
+; Key that shows/hides the in-game overlay
+UiHotkey=F7
+; In-game overlay position and size (0..1, origin bottom-left)
+UiX=0.24
+UiY=0.44
+UiWidth=0.31
+UiHeight=0.28
+; Overlay text wrap width (characters) and text color (RRGGBB, empty = stock)
+UiWrapWidth=72
+UiColor=
+; External console font size (10..40)
+FontSize=18
+; 1 = keep the external console hidden on game start, 0 = show it immediately
+StartHidden=1
+; Natives blocked at startup (comma-separated), e.g. SetDayNightModels, EndGame
+BlockNatives=
+
+[hotkeys]
+; Bind a key to a console command (executed while the game window is focused).
+; Examples:
+; F9=run MyScript
+; F10=help GetHandleCount
+
+[aliases]
+; Command aliases are stored here automatically by:
+;   alias name = command
